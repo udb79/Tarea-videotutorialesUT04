@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validación de formularios</title>
+</head>
+<body>
+
+    <h1 style="color: blue;">10 Validación de formularios</h1>
+
+    <h1>Formulario de envio</h1>
+
+    <form action="procesa.php" onsubmit="return validaFormulario()">
+
+        <p><label for="nombre">Nombre:</label><input type="text" name="nombre" id="nombre"></p>
+        <p><label for="edad">Edad:</label><input type="text" name="edad" id="edad"></p>
+        <p><input type="submit" value="Enviar Datos"></p>
+
+    </form>
+
+    <script type="text/javascript">
+
+        function validaFormulario() {
+
+            var nombre = document.getElementById("nombre");
+
+            if ( nombre.value.length == 0 ) {
+                alert("El nombre no puede estar vacío");
+                return false;
+            }
+
+            var edad = document.getElementById("edad");
+            if ( parseInt( edad.value ) < 18 ) {
+                alert("La edad no puede ser menor que 18");
+                return false;
+            }
+
+            alert("Datos correctos. Procedo a enviar");
+            return true;
+
+        }
+
+    </script>
+    
+</body>
+</html>

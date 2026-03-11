@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Media</title>
+</head>
+<body>
+
+    <h1 style="color: blue;">05 Ejercicio nota media</h1>
+    <p><button onclick="notaMedia()">Calcular nota media</button></p>
+
+    <script type="text/javascript">
+
+        function notaMedia() {
+            
+            let numNotas = parseInt ( prompt("Dime el número de notas") );
+            let suma = 0;
+            let nota;
+            for (let i = 1; i <= numNotas; i++) {
+                let nota = parseInt ( prompt("Dime la " + i + "ª nota") );
+                suma = suma + nota;
+            }
+            let media = suma / numNotas;
+
+            alert("La media es " + media);
+        }
+      
+    </script>
+
+
+</body>
+</html>

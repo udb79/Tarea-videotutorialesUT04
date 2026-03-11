@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso Javascript II</title>
+    
+    <style type="text/css">
+
+        img { width: 200px; height: 200px;}
+        .importante { color: blue; background-color: lightblue; }
+
+    </style>
+
+</head>
+<body>
+
+    <h1 style="color: blue;">17 Repaso Javascript visto II ( Manejo del DOM )</h1>
+
+    <h1 id="titulo">Título</h1>
+    <h1 id="titulo2">Título</h1>
+
+    <p>usuario: <input id="usuario" type="text" value="Pepe"></p>
+
+    <img id="imagen" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Campo_de_Criptana_Molinos_de_Viento_1.jpg"><br>
+
+    <button onclick="cambiaTitulo()">Cambia Título</button>
+    <button onclick="cambiaImagen()">Cambia Imagen</button>
+    <button onclick="cambiaValor()">Cambia Valor</button>
+    <button onclick="cambiaColor()">Cambia Color</button>
+    <button onclick="ocultaImagen()">Oculta Imagen</button>
+    <button onclick="aplicaClase()">Aplica Clase</button>
+    <button onclick="nuevoHTML()">Nuevo HTML</button>
+    <p>Idioma: 
+        <select id="idioma" onchange="cambiaIdioma()">
+            <option value="es">Español</option>
+            <option value="en">Inglés</option>
+        </select>
+    </p>
+
+    <script type="text/javascript">
+
+        function cambiaTitulo() {
+
+            let titulo = document.getElementById("titulo");
+            titulo.innerHTML = "Título NUEVO";
+
+        }
+
+        function cambiaImagen() {
+
+            let imagen = document.getElementById("imagen").src = "https://m.media-amazon.com/images/I/71kdJikvR4L._AC_UF1000,1000_QL80_.jpg";
+
+        }
+
+        function cambiaValor() {
+
+            let usuario = document.getElementById("usuario").value = "Admin";
+
+        }
+
+        function cambiaColor() {
+
+            let titulo = document.getElementById("titulo");
+            titulo.style.color = "red";
+            titulo.style.backgroundColor = "yellow";
+            titulo.style.fontSize = "4em";
+            titulo.style.border = "2px solid red";
+
+        }
+
+        function ocultaImagen() {
+
+            let imagen = document.getElementById("imagen").style.display = "none";
+
+        }
+
+        function aplicaClase() {
+
+            let titulo = document.getElementById("titulo2");
+            titulo.className = "importante";
+
+        }
+
+        function nuevoHTML() {
+
+            document.write("<h1>Nuevo HTML</h1>");
+
+        }
+
+        function cambiaIdioma() {
+
+            let miSelect = document.getElementById("idioma");
+            let titulo = document.getElementById("titulo");
+
+            if ( miSelect.value == "en") {
+                titulo.innerHTML = "New Title";
+            } else {
+                titulo.innerHTML = "Nuevo Título";
+            }
+
+        }
+
+    </script>
+    
+</body>
+</html>

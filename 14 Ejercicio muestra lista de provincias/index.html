@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector de pais</title>
+</head>
+<body>
+
+    <h1 style="color: blue;">14 Ejercicio muestra lista de provincias</h1>
+
+    <h1>País de envío</h1>
+
+    <form>
+        <label for="pais">País: </label>
+        <select id="pais" name="pais" onchange="cambiaPais()">
+            <option value="noseleccionado">Elija destino</option>
+            <option value="es">España</option>
+            <option value="xx">Fuera de España</option>
+        </select>
+        <select style="visibility: hidden;" id="provincia" name="provincia">
+            <option value="noseleccionado">Elija provincia</option>
+            <option value="ma">Madrid</option>
+            <option value="to">Toledo</option>
+            <option value="cr">Ciudad Real</option>
+            <option value="cu">Cuenca</option>
+        </select>
+    </form>
+    
+    <script type="text/javascript">
+
+        function cambiaPais() {
+
+            var pais = document.getElementById("pais");
+            var provincia = document.getElementById("provincia");
+            
+            if ( pais.value == "es" ) { provincia.style.visibility = "visible"; }
+            else { provincia.style.visibility = "hidden"; }
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascrip y el DOM 2ª parte</title>
+
+    <style type="text/css">
+
+        .importante {
+            background-color: red;
+            color: yellow;
+            font-size: 30px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1 style="color: blue;">08 document.write y className</h1>
+
+    <h1 id="titulo">Título Inicial</h1>
+    <p><button onclick="aplicaClase()">Aplicar Clase</button></p>
+
+    <script type="text/javascript">
+        
+        function aplicaClase() {
+
+            document.getElementById("titulo").className = "importante";
+
+        }
+    
+    </script>
+    
+</body>
+</html>

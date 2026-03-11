@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores, Funciones y Depuración</title>
+</head>
+<body>
+   
+   <h1 style="color: blue;">Operadores, Funciones y Depuración</h1>
+   <p><button onclick="esMultiploDe7()">¿Es Múltiplo de 7?</button></p>
+   <p><button onclick="sumaNumeros()">Suma Números</button></p>
+   <p><button onclick="diceImpar()">Par o Impar</button></p>
+
+    <script>
+
+        function esMultiploDe7() {
+            let numero = prompt ("Dime un número");
+
+            if( numero%7 == 0)
+                { alert( "Es múltiplo de 7" ) } else
+                { alert( "No es múltiplo de 7" ) };
+        }
+
+        function sumaNumeros() {
+            let numero1 = parseInt( prompt ("Dime un número")) ;
+            let numero2 = parseInt( prompt ("Dime otro número")) ;
+            let suma = numero1 + numero2;
+
+            alert( "La suma de " + numero1 + " y " + numero2 + " es " + suma );
+        }
+
+        function parImpar( num ) {
+            if( num%2 == 0)
+                { return "par" } else
+                { return "impar" };
+        }
+
+        function diceImpar() {
+            let numero = parseInt( prompt ("Dime un número") );
+            let resultado = parImpar(numero);
+
+            alert( "El número " + numero + " es " + resultado );
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM y Javascrip</title>
+    <style type="text/css">
+
+        #caja{
+            border: 1px solid blue;
+            padding: 20px;
+            width: 300px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1 style="color: blue;">07 Cambio de atributos html y propiedades CSS</h1>
+
+    <h1 id="titulo">Título inicial</h1>
+    <div id="caja">Contenido caja</div>
+    <img src="https://www.campodecriptana.info/images/turismo/casco-historico/sierra/portada.jpg" id="imagen" width="200" height="300">
+
+    <p><button onclick="cambiaTitulo()">Cambiar título</button></p>
+    <p><button onclick="cambiaAnchoImagen()">Cambiar ancho imagen</button></p>
+    <p><button onclick="cambiaSrcImagen()">Cambiar imagen</button></p>
+    <p><button onclick="cambiaCaja()">Cambiar tamaño caja</button></p>
+
+    <script type="text/javascript">
+
+        function cambiaTitulo() {
+
+            var titulo = document.getElementById("titulo");
+            if (titulo.innerHTML == "Título inicial") {
+                titulo.innerHTML = "Nuevo título";
+            } else {
+                titulo.innerHTML = "Título inicial";
+            }
+            document.getElementById("caja").style.border = "1px solid red";
+
+        }
+
+        function cambiaAnchoImagen() {
+
+            var imagen = document.getElementById("imagen");
+            imagen.width = imagen.width + 100;
+
+        }
+
+        function cambiaSrcImagen() {
+
+            document.getElementById("imagen").src = "https://img.freepik.com/vector-gratis/ilustracion-don-quijote-dibujado-mano_23-2149882783.jpg";
+        
+        }
+
+        function cambiaCaja() {
+
+            var caja = document.getElementById("caja");
+            caja.style.width = "500px";
+            caja.style.backgroundColor = "lightgreen";
+            caja.style.fontSize = "50px";
+            caja.style.color = "red";
+        
+        }
+
+    </script>
+
+</body>
+</html>

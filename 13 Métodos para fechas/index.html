@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos para fechas (Dates)</title>
+</head>
+<body>
+
+    <h1 style="color: blue;">13 Métodos para fechas</h1>
+
+    <label for="fecha">Fecha</label>
+    <input type="date" name="fecha" id="fecha"><br>
+    <button onclick="procesaFecha()">Procesa Fecha</button>
+
+    <script type="text/javascript">
+
+        function procesaFecha() {
+
+            var fechaStr = document.getElementById("fecha").value;
+            var fechaDate = new Date( fechaStr );
+            
+            var diaMes = fechaDate.getDate();
+            var diaSemana = fechaDate.getDay();
+            var mes = fechaDate.getMonth();
+            var anio = fechaDate.getFullYear();
+
+            alert(
+
+                "Día del mes: " + diaMes +
+                ", Día de la semana: " + diaSemana +
+                ", Mes: " + mes +
+                ", Año: " + anio    
+            );
+        }
+
+    </script>
+    
+</body>
+</html>
